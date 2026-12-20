@@ -2,6 +2,10 @@
 
 Aplicação estática de diagnóstico de maturidade empresarial com nove áreas e 71 perguntas. Inclui Inovação e tecnologias aplicadas, seleção livre de áreas, evidências, histórico, gráficos de barras e radar, relatório PDF com download direto e nível de gestão em destaque e exportação/importação JSON.
 
+## Nota geral
+
+A nota geral é a média ponderada dos pilares: Operações e Inovação têm peso 2 e os demais, peso 1 (constante `pillarWeights` em `engine.js`). Os pesos entram no índice de maturidade e na classificação do nível de gestão. As horas de consultoria seguem a planilha original (média simples dos seis pilares originais) e não usam esses pesos. Método `360-2.1`; arquivos JSON do método `360-2.0` continuam sendo importados e são recalculados com os pesos.
+
 ## Publicação
 
 Os arquivos funcionam na raiz de um site ou em uma subpasta. Não exigem instalação, compilação, domínio próprio, banco de dados ou chave de acesso.

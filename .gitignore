@@ -1,0 +1,12 @@
+# Dados de diagnósticos e relatórios gerados pelo aplicativo (contêm dados de clientes).
+# Não devem ser enviados a este repositório público.
+diagnostico-360-*.json
+Relatorio-Diagnostico-360-*.pdf
+
+# Planilhas de empresas e de trabalho
+*.xlsx
+*.xls
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
